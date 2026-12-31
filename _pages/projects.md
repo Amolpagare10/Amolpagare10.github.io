@@ -24,29 +24,21 @@ body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*=
 
 <ul class="tech-text">
   <!-- DDP -->
-  <li><strong>Dual Degree Project: KianV SoC Tapeout in TSMC 65 nm</strong><br>Guide: Prof. Laxmeesha Somappa<br>Took a Linux-capable RV32IMA RISC-V SoC with SV32 virtual memory from FPGA bring-up to a 1 mm × 2 mm ASIC tapeout.</li>
+  <li><strong>Dual Degree Project: KianV SoC Tapeout in TSMC 65 nm</strong><br>Guide: Prof. Laxmeesha Somappa<br>I took a Linux-capable RV32IMA RISC-V SoC with SV32 virtual memory from FPGA bring-up to a 1 mm × 2 mm ASIC tapeout in TSMC 65 nm. The SoC was first booted to a Linux shell on a ULX3S FPGA board and then adapted for ASIC implementation. My work covered synthesis, equivalence checking, physical design and signoff.</li>
   <details class="gh-collapse">
-    <summary><strong>DDP: Project Details</strong></summary>
+    <summary><strong>Project Details</strong></summary>
     <div class="collapse-outer">
       <div class="gh-box gh-info collapse-body">
-        <p><strong>Architecture:</strong> Multicycle RV32IMA core with machine, supervisor and user modes, atomic operations, and exception and interrupt handling.</p>
-        <p><strong>Memory:</strong> SV32 virtual memory with a two-level page table walker and separate 64-entry instruction and data TLBs.</p>
-        <p><strong>Peripherals:</strong> Memory-mapped UART, SDRAM, SPI NOR flash, SD card, GPIO and CLINT timer.</p>
-        <p><strong>FPGA bring-up:</strong> Booted OpenSBI and uLinux to a user shell on a ULX3S board through a two-stage bootloader.</p>
-        <p><strong>ASIC changes:</strong> Replaced FPGA primitives with ASIC IO pads, added a reset synchronizer, moved flash access to standard SPI and increased the cache from 2 KB to 4 KB, targeting 50 MHz.</p>
-        <p><strong>Implementation:</strong> Synthesis in Cadence Genus, equivalence checking in Conformal, and floorplanning, power planning, clock tree synthesis and routing in Innovus.</p>
-        <p><strong>Challenges:</strong> A flip-flop-based cache made the design dense and congested, so hold violations were fixed by manual cell insertion and resizing.</p>
-        <p><strong>Signoff:</strong> Completed DRC (with waivers), antenna and LVS checks, then submitted the final GDS through MUSE.</p>
-        <!-- Uncomment only after your guide approves making the report public
-        📄 <a href="/assets/reports/ddp-stage1-report.pdf" target="_blank">Stage I Report</a>
-        -->
+        <p><strong>Design:</strong> Multicycle RV32IMA core with SV32 MMU, UART, SDRAM, SPI flash, SD card and GPIO.</p>
+        <p><strong>Flow:</strong> Cadence Genus, Conformal and Innovus, followed by DRC, antenna and LVS signoff.</p>
+        <p><strong>Challenge:</strong> Fixed hold violations in a dense, flip-flop-based cache design.</p>
       </div>
     </div>
   </details>
   <!-- RnD -->
-  <li><strong>EE 691 RnD Project: Feedforward Compensation of a Two-Stage OTA</strong><br>Guide: Prof. Rahul Singh<br>Studied and simulated feedforward compensation of a two-stage OTA with a folded-cascode first stage.</li>
+  <li><strong>Research and Development Project: Feedforward Compensation of a Two-Stage OTA</strong><br>Guide: Prof. Rahul Singh<br>I studied and simulated feedforward compensation of a fully differential two-stage OTA with a folded-cascode first stage. The feedforward path gave high unity-gain bandwidth but a low phase margin. Adding a small Miller capacitor improved the phase margin at the cost of some bandwidth.</li>
   <details class="gh-collapse">
-    <summary><strong>RnD: Project Details</strong></summary>
+    <summary><strong>Project Details</strong></summary>
     <div class="collapse-outer">
       <div class="gh-box gh-info collapse-body">
         <p><strong>Circuit:</strong> Fully differential OTA with a folded-cascode first stage, a common-source second stage and common-mode feedback.</p>
@@ -54,7 +46,7 @@ body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*=
         <p><strong>Analysis:</strong> Derived the DC gain, poles, zero location, unity-gain bandwidth and slew rate.</p>
         <p><strong>Feedforward only:</strong> About 37 dB DC gain, 3.45 GHz unity-gain bandwidth and 35.2° phase margin in simulation.</p>
         <p><strong>Hybrid compensation:</strong> Adding a 57 fF Miller capacitor raised phase margin to 45.7°, with bandwidth reducing to 2.68 GHz.</p>
-        📄 <a href="/assets/reports/ota-rnd-report.pdf" target="_blank">Project Report</a>
+        📄 <a href="/files/RnD_Report.pdf" target="_blank">Project Report</a>
       </div>
     </div>
   </details>
