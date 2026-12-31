@@ -7,6 +7,12 @@ classes: wide
 custom_css: hackathon.css
 ---
 
+<style>
+body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*="fa"]) {
+  font-family: Optima, Candara, "Segoe UI", sans-serif !important;
+}
+</style>
+
 <div class="tech-bg"></div>      
 <div class="circuit-lines"></div> 
 
