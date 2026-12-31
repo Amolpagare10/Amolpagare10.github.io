@@ -1,84 +1,44 @@
 ---
-layout: single
-permalink: /about/
+layout: splash
+permalink: /
 title: ""
-author_profile: true
+author_profile: false
 classes: wide
-custom_css: about_tab.css
+custom_css: home.css
 ---
-
-<div class="tech-bg"></div>      
-<div class="circuit-lines"></div> 
-
-<div class="tech-wrapper">
-
-<div class="tech-hero">
-  <h1 class="tech-title">Hi! I'm <strong>Amol</strong> 👋🏻</h1>
-
-  <p class="tech-subtitle">
-    yeyeyeyey I’m a Fourth-Year Dual Degree student in the Electrical Engineering Department at <strong>IIT Bombay</strong>, specializing in <strong>Electronic Systems</strong>. I work at the intersection of <strong>computer architecture, VLSI design, embedded systems, and intelligent algorithms</strong>.
-  </p>
-
-  <p class="tech-subtitle">
-    Over the past few years, I’ve built systems that span the entire hardware stack — from transistor-level device modeling and physical design, to full RISC-V SoCs capable of booting Linux, to machine learning pipelines and computational biology workflows.
-  </p>
+ 
+<div class="home">
+<header class="hero">
+<div>
+<h1>Amol Pagare</h1>
+<p class="lead">I design processors and the silicon they run on.</p>
+<p>I’m a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at IIT Bombay, working where hardware meets software. Next, I’ll be joining Qualcomm as a Hardware Engineer.</p>
+<p class="actions"><a class="btn solid" href="/academics">View projects</a> <a class="btn" href="/about/">About me</a></p>
 </div>
-
-<h2 class="tech-heading">🧠 What I've Worked On</h2>
-<ul class="tech-text">
-  <li><span class="view-projects">Computer Architecture</span><br>RISC-V SoCs, OoO superscalar pipelines, caches, branch predictors</li>
-  <li><span class="view-projects">VLSI Design & CAD</span><br>RTL-to-GDS, process simulation, ROBDDs, ATPG, formal verification</li>
-  <li><span class="view-projects">Embedded & FPGA Systems</span><br>dsPIC/ESP32 controllers, FPGA SoCs, digital signal pipelines</li>
-  <li><span class="view-projects">AI/ML + Signal Processing</span><br>wavelet-based segmentation, reinforcement learning, forecasting</li>
-  <li><span class="view-projects">Computational Science</span><br>multi-omics pipelines, docking simulations, quantum algorithms</li>
-</ul>
-
-<section class="tech-section">
-  <h2 class="tech-heading">🔧 Systems & Architecture Experience</h2>
-  <p class="tech-text">
-    I’ve implemented full RISC-V systems—from microarchitectures to SoC boot flows. My key work includes building a 
-    <strong>complete RISC-V SoC around the KianV core with SV32 virtual memory</strong>, implementing multicycle CPU control, integrating peripherals (UART, GPIO, SDRAM, SPI Flash, CLINT), and <strong>successfully booting Linux on FPGA</strong> using OpenSBI and U-Boot.
-  </p>
-
-  <p class="tech-text">
-    I’ve also designed <strong>OoO superscalar processors</strong> with ROB, reservation stations, speculative execution, physical-register files, and full hazard-handling logic, along with <strong>in-order superscalar VERILOG/VHDL pipelines</strong> based on scoreboarding.
-  </p>
+<figure class="die">
+<div class="chip" aria-hidden="true">
+<span class="core">KianV RISC-V</span><span>SDRAM</span><span>SPI Flash</span><span>UART</span><span>GPIO</span><span>CLINT</span>
+</div>
+<figcaption>1 mm × 2 mm, TSMC 65 nm. Block layout is illustrative.</figcaption>
+</figure>
+</header>
+<section class="now">
+<h2>On my bench now</h2>
+<p>For my Dual Degree Project with Prof. Laxmeesha Somappa, I’m designing and implementing a RISC-V SoC, leading to an ASIC tapeout in TSMC 65 nm.</p>
 </section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">⚙️ VLSI, CAD & Fabrication</h2>
-  <p class="tech-text">
-    My VLSI work spans device physics, RTL design, and physical implementation. I’ve simulated fabrication steps (oxidation, diffusion, implantation) using <strong>Sentaurus, SRIM/TRIM, NanoHUB</strong>, studied advanced nodes (FinFET/GAAFET), and analyzed models like Deal–Grove and Massoud.
-  </p>
-
-  <p class="tech-text">
-    On the CAD side, I’ve built systems using <strong>ROBDDs, ATPG (minisat), equivalence checking, deductive fault simulation</strong>, and designed circuits via Aa(Algorithmic Assembly)→VHDL workflows. I’ve also completed full RTL-to-GDS flows in <strong>OpenLane</strong> using <strong>SkyWater 130nm PDK</strong> including synthesis, place-route, DRC/LVS, and Liberty/LEF generation.
-  </p>
+<section>
+<h2>What else I build</h2>
+<dl>
+<div><dt>ADAS acceleration</dt><dd>FPGA hardware for driver-assistance workloads.</dd></div>
+<div><dt>Processors</dt><dd>Out-of-order superscalar designs and GPU architecture.</dd></div>
+<div><dt>Quantum computing</dt><dd>Quantum algorithms, with an award in the IBM Quantum Challenge.</dd></div>
+<div><dt>Teaching</dt><dd>Teaching Assistant for EE 709, Testing and Verification of VLSI Circuits.</dd></div>
+</dl>
 </section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">📡 Embedded Systems & Hardware Design</h2>
-  <p class="tech-text">
-    I’ve designed full embedded systems such as <strong>EcoSync 8X</strong>, an ultrasonic SHM device with dsPIC33A, ESP32 pipelines, custom PCBs, and enclosure design. My coursework includes extensive MCU development (8051, dsPIC), analog design (filters, log amplifiers), and biomedical instrumentation (ECG amplifier).
-  </p>
+<section>
+<h2>Away from the chip</h2>
+<p>I build RC planes, and I developed XLR8, a robot made to get through complex paths in minimum time. I also follow financial markets and quantitative analysis.</p>
+<p><a href="/hackathons">See my hackathons</a></p>
 </section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">🧬 AI, Computational Science & Machine Learning</h2>
-  <p class="tech-text">
-    I’ve applied ML and signal processing techniques to diverse problems—from <strong>wavelet-enhanced U-Net architectures for MRI segmentation</strong> to <strong>Monte Carlo simulations for option pricing</strong>, and <strong>multi-omics analysis</strong> integrating genomic variants and miRNA networks. 
-  </p>
-
-  <p class="tech-text">
-    My experience also includes <strong>deep reinforcement learning</strong> (DDQN, Monte Carlo ES), chess engines, and quantum algorithms, including VQE, Grover’s, Simon’s, Shor’s, and teleportation protocols.
-  </p>
-</section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">📘 Complete Project Portfolio</h2>
-  <p class="tech-text">
-    You can find my full list of academic and research projects here:<br>
-    <a href="/academics" class="view-projects">➡️ View All Projects</a><br>
-    <a href="/hackathons" class="view-projects">➡️ View Hackathons</a>
-  </p>
-</section>
+</div>
+ 
