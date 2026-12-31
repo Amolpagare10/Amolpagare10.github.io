@@ -45,32 +45,25 @@ ul.ta-list p { margin: 4px 0 0; text-align: justify; }
   <h1 class="tech-title">Hi, I'm <strong>Amol</strong></h1>
 
   <p>
-    I’m currently a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at <strong>IIT Bombay</strong>, where I’m designing a RISC-V SoC for tapeout in TSMC 65nm. After graduating, I’ll be joining <strong>Qualcomm</strong> as a Hardware Engineer.
+    I’m a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at <strong>IIT Bombay</strong>. I’m passionate about computer architecture, VLSI design, and building systems at the intersection of hardware and software. I’ll be joining <strong>Qualcomm</strong> as a Hardware Engineer.
   </p>
 
   <p>
-    I have a background in computer architecture, VLSI design, and embedded systems, with work spanning FPGA-based ADAS acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, including an award in the IBM Quantum Challenge. My Dual Degree Project is with <strong>Prof. Laxmeesha Somappa</strong>, and I’ve been a Teaching Assistant for EE 709 (Testing and Verification of VLSI Circuits).
+    I’m currently pursuing my Dual Degree Project under <strong>Prof. Laxmeesha Somappa</strong>, focusing on the design and implementation of a RISC-V SoC, and have taped out a 1mm × 2mm ASIC in TSMC 65nm technology. My work also spans FPGA-based acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, where I received an award in the IBM Quantum Challenge 2024.
   </p>
 
   <p>
-    Away from chips, I like building things with my hands, from RC planes to XLR8, a robot made to get through complex paths in minimum time. I also enjoy following finance, quantitative analysis, and financial markets.
+    Beyond computing, I enjoy following finance, quantitative analysis, and financial markets.
   </p>
 </div>
 
-<h2 class="tech-heading">🧠 What I Work On</h2>
+<h2 class="tech-heading">What I Work On</h2>
 <ul class="tech-text">
   <li><span class="view-projects">ASIC Design</span><br>RISC-V SoC design and tapeout in TSMC 65nm</li>
   <li><span class="view-projects">Computer Architecture</span><br>Out-of-order superscalar processors, GPU architecture</li>
   <li><span class="view-projects">FPGA Acceleration</span><br>Hardware for ADAS workloads</li>
   <li><span class="view-projects">Quantum Computing</span><br>Quantum algorithms, award in the IBM Quantum Challenge</li>
 </ul>
-
-<section class="tech-section">
-  <h2 class="tech-heading">🔬 Current Focus</h2>
-  <p class="tech-text">
-    For my Dual Degree Project under <strong>Prof. Laxmeesha Somappa</strong>, I’m designing and implementing a RISC-V SoC, culminating in a <strong>1mm × 2mm ASIC tapeout in TSMC 65nm</strong> technology.
-  </p>
-</section>
 
 <section class="tech-section">
   <h2 class="tech-heading">Teaching Assistantships</h2>
