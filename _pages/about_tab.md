@@ -7,16 +7,22 @@ classes: wide
 custom_css: about_tab.css
 ---
 
+<style>
+body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*="fa"]) {
+  font-family: Optima, Candara, "Segoe UI", sans-serif !important;
+}
+</style>
+
 <div class="tech-bg"></div>
 <div class="circuit-lines"></div>
 
 <div class="tech-wrapper">
 
 <div class="tech-hero">
-  <h1 class="tech-title">Hi, I'm <strong>Amol Pagare</strong> 👋🏻</h1>
+  <!-- <h1 class="tech-title">Hi, I'm <strong>Amol Pagare</strong> 👋🏻</h1> -->
 
   <p class="tech-subtitle">
-    I’m a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at <strong>IIT Bombay</strong>. I’m passionate about <strong>computer architecture, VLSI design</strong>, and building systems where hardware meets software.
+    I’m a final-year Dual Degree student (B.Tech + M.Tech) in Electrical Engineering at <strong>IIT Bombay</strong>. I’m passionate about <strong>computer architecture, VLSI design</strong>, and building systems where hardware meets software.
   </p>
 
   <p class="tech-subtitle">
@@ -46,14 +52,14 @@ custom_css: about_tab.css
   </p>
 </section>
 
-<section class="tech-section">
+<!-- <section class="tech-section">
   <h2 class="tech-heading">✈️ Beyond Computing</h2>
   <p class="tech-text">
     I enjoy hands-on engineering, from building <strong>RC planes</strong> to developing <strong>XLR8</strong>, a robot designed to navigate complex paths in minimum time. I also have a keen interest in finance, quantitative analysis, and financial markets.
   </p>
-</section>
+</section> -->
 
-<section class="tech-section">
+<!-- <section class="tech-section">
   <h2 class="tech-heading">📘 Explore More</h2>
   <p class="tech-text">
     <a href="/about/" class="view-projects">➡️ About Me</a><br>
@@ -62,4 +68,4 @@ custom_css: about_tab.css
   </p>
 </section>
 
-</div>
+</div> -->
