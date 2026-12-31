@@ -1,10 +1,10 @@
 ---
 layout: single
-permalink: /academics/
+permalink: /projects/
 title: ""
 author_profile: true
 classes: wide
-custom_css: academics.css
+custom_css: projects.css
 ---
 
 <style>
