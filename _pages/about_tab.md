@@ -49,7 +49,7 @@ ul.ta-list p { margin: 4px 0 0; text-align: justify; }
   </p>
 
   <p>
-    I’m currently pursuing my Dual Degree Project under <strong>Prof. Laxmeesha Somappa</strong>, focusing on the design and implementation of a RISC-V SoC, and have taped out a 1mm × 2mm ASIC in TSMC 65nm technology. My work also spans FPGA-based acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, where I received an award in the IBM Quantum Challenge 2024.
+    I’m currently pursuing my Dual Degree Project under <strong>Prof. Laxmeesha Somappa</strong>, focusing on the design and implementation of a RISC-V SoC, and have taped out a 1mm × 2mm ASIC in TSMC 65nm technology. My work also spans FPGA-based acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, where I received an award in the <strong><a href="https://www.credly.com/badges/e92d2ee3-876c-4d97-8965-81d286229978/linked_in_profile">IBM Quantum Challenge 2024</a></strong>.
   </p>
 
   <p>

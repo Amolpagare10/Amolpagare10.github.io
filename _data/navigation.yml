@@ -8,8 +8,8 @@ main:
   # - title: "Home"
   # url: /about/
 
-  - title: "Academic Work"
-    url: /academics/
+  - title: "Projects"
+    url: /projects/
 
   # - title: "Resume"
   #   url: /files/Amol_Pagare_Resume.pdf
