@@ -4,85 +4,78 @@ permalink: /
 title: ""
 author_profile: true
 classes: wide
-custom_css: about.css
+custom_css: about_tab.css
 ---
 
-<div class="tech-bg"></div>      
-<div class="circuit-lines"></div> 
+<style>
+body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*="fa"]) {
+  font-family: Optima, Candara, "Segoe UI", sans-serif !important;
+}
+ul.tech-text li span.view-projects { display: block !important; width: fit-content; margin: 0 0 10px !important; }
+ul.tech-text li br { display: none; }
+ul.tech-text li { margin: 0 0 10px !important; }
+
+/* Intro: plain text, no box (overrides about_tab.css) */
+.tech-wrapper .tech-hero {
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.tech-wrapper .tech-hero h1, .tech-wrapper .tech-hero p { color: #222; text-shadow: none; }
+.tech-wrapper .tech-hero h1 { margin-top: 0; }
+@media (prefers-color-scheme: dark) {
+  .tech-wrapper .tech-hero h1, .tech-wrapper .tech-hero p { color: #e6e6e6; }
+}
+
+/* Teaching Assistantships list */
+ul.ta-list { list-style: square; padding-left: 1.2em; }
+ul.ta-list li { margin-bottom: 14px; }
+ul.ta-list p { margin: 4px 0 0; text-align: justify; }
+</style>
+
+<div class="tech-bg"></div>
+<div class="circuit-lines"></div>
 
 <div class="tech-wrapper">
 
 <div class="tech-hero">
-  <h1 class="tech-title">Hi! I'm <strong>Amol</strong> 👋🏻</h1>
+  <h1 class="tech-title">Hi, I'm <strong>Amol</strong></h1>
 
-  <p class="tech-subtitle">
-    I’m a Fourth-Year Dual Degree student in the Electrical Engineering Department at <strong>IIT Bombay</strong>, specializing in <strong>Electronic Systems</strong>. I work at the intersection of <strong>computer architecture, VLSI design, embedded systems, and intelligent algorithms</strong>.
+  <p>
+    I’m a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at <strong>IIT Bombay</strong>. I’m passionate about computer architecture, VLSI design, and building systems at the intersection of hardware and software. I’ll be joining <strong>Qualcomm</strong> as a Hardware Engineer.
   </p>
 
-  <p class="tech-subtitle">
-    Over the past few years, I’ve built systems that span the entire hardware stack — from transistor-level device modeling and physical design, to full RISC-V SoCs capable of booting Linux, to machine learning pipelines and computational biology workflows.
+  <p>
+    I’m currently pursuing my Dual Degree Project under <strong>Prof. Laxmeesha Somappa</strong>, focusing on the design and implementation of a RISC-V SoC, and have taped out a 1mm × 2mm ASIC in TSMC 65nm technology. My work also spans FPGA-based acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, where I received an award in the <strong><a href="https://www.credly.com/badges/e92d2ee3-876c-4d97-8965-81d286229978/linked_in_profile">IBM Quantum Challenge 2024</a></strong>.
+  </p>
+
+  <p>
+    Beyond computing, I enjoy following finance, quantitative analysis, and financial markets.
   </p>
 </div>
 
-<h2 class="tech-heading">🧠 What I've Worked On</h2>
+<h2 class="tech-heading">What I Work On</h2>
 <ul class="tech-text">
-  <li><span class="view-projects">Computer Architecture</span><br>RISC-V SoCs, OoO superscalar pipelines, caches, branch predictors</li>
-  <li><span class="view-projects">VLSI Design & CAD</span><br>RTL-to-GDS, process simulation, ROBDDs, ATPG, formal verification</li>
-  <li><span class="view-projects">Embedded & FPGA Systems</span><br>dsPIC/ESP32 controllers, FPGA SoCs, digital signal pipelines</li>
-  <li><span class="view-projects">AI/ML + Signal Processing</span><br>wavelet-based segmentation, reinforcement learning, forecasting</li>
-  <li><span class="view-projects">Computational Science</span><br>multi-omics pipelines, docking simulations, quantum algorithms</li>
+  <li><span class="view-projects">ASIC Design</span><br>RISC-V SoC design and tapeout in TSMC 65nm</li>
+  <li><span class="view-projects">Computer Architecture</span><br>Out-of-order superscalar processors, GPU architecture</li>
+  <li><span class="view-projects">FPGA Acceleration</span><br>Hardware for ADAS workloads</li>
+  <li><span class="view-projects">Quantum Computing</span><br>Quantum algorithms, award in the IBM Quantum Challenge</li>
 </ul>
 
 <section class="tech-section">
-  <h2 class="tech-heading">🔧 Systems & Architecture Experience</h2>
-  <p class="tech-text">
-    I’ve implemented full RISC-V systems—from microarchitectures to SoC boot flows. My key work includes building a 
-    <strong>complete RISC-V SoC around the KianV core with SV32 virtual memory</strong>, implementing multicycle CPU control, integrating peripherals (UART, GPIO, SDRAM, SPI Flash, CLINT), and <strong>successfully booting Linux on FPGA</strong> using OpenSBI and U-Boot.
-  </p>
-
-  <p class="tech-text">
-    I’ve also designed <strong>OoO superscalar processors</strong> with ROB, reservation stations, speculative execution, physical-register files, and full hazard-handling logic, along with <strong>in-order superscalar VERILOG/VHDL pipelines</strong> based on scoreboarding.
-  </p>
+  <h2 class="tech-heading">Teaching Assistantships</h2>
+  <ul class="ta-list">
+    <li><strong>EE 789: Algorithmic Design for Digital System</strong>
+      <p>Spring 2027, <a href="https://www.ee.iitb.ac.in/people/faculty/madhav-p-desai/">Prof. Madhav Desai</a></p></li>
+    <li><strong>SOM 405: Public Speaking and Storytelling for Executives</strong>
+      <p>Spring 2027, Prof. M. R. Das</p></li>
+    <li><strong>EE 709: Testing and Verification of VLSI Circuits</strong>
+      <p>Autumn 2026, <a href="https://www.ee.iitb.ac.in/people/faculty/madhav-p-desai/">Prof. Madhav Desai</a></p>
+      <p>Collaborated with the professor in creating installation guides and evaluating the answer sheets of 200+ students.</p></li>
+  </ul>
 </section>
 
-<section class="tech-section">
-  <h2 class="tech-heading">⚙️ VLSI, CAD & Fabrication</h2>
-  <p class="tech-text">
-    My VLSI work spans device physics, RTL design, and physical implementation. I’ve simulated fabrication steps (oxidation, diffusion, implantation) using <strong>Sentaurus, SRIM/TRIM, NanoHUB</strong>, studied advanced nodes (FinFET/GAAFET), and analyzed models like Deal–Grove and Massoud.
-  </p>
-
-  <p class="tech-text">
-    On the CAD side, I’ve built systems using <strong>ROBDDs, ATPG (minisat), equivalence checking, deductive fault simulation</strong>, and designed circuits via Aa(Algorithmic Assembly)→VHDL workflows. I’ve also completed full RTL-to-GDS flows in <strong>OpenLane</strong> using <strong>SkyWater 130nm PDK</strong> including synthesis, place-route, DRC/LVS, and Liberty/LEF generation.
-  </p>
-</section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">📡 Embedded Systems & Hardware Design</h2>
-  <p class="tech-text">
-    I’ve designed full embedded systems such as <strong>EcoSync 8X</strong>, an ultrasonic SHM device with dsPIC33A, ESP32 pipelines, custom PCBs, and enclosure design. My coursework includes extensive MCU development (8051, dsPIC), analog design (filters, log amplifiers), and biomedical instrumentation (ECG amplifier).
-  </p>
-</section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">🧬 AI, Computational Science & Machine Learning</h2>
-  <p class="tech-text">
-    I’ve applied ML and signal processing techniques to diverse problems—from <strong>wavelet-enhanced U-Net architectures for MRI segmentation</strong> to <strong>Monte Carlo simulations for option pricing</strong>, and <strong>multi-omics analysis</strong> integrating genomic variants and miRNA networks. 
-  </p>
-
-  <p class="tech-text">
-    My experience also includes <strong>deep reinforcement learning</strong> (DDQN, Monte Carlo ES), chess engines, and quantum algorithms, including VQE, Grover’s, Simon’s, Shor’s, and teleportation protocols.
-  </p>
-</section>
-
-<section class="tech-section">
-  <h2 class="tech-heading">📘 Complete Project Portfolio</h2>
-  <p class="tech-text">
-    You can find my full list of academic and research projects here:<br>
-    <a href="/academics" class="view-projects">➡️ View All Projects</a><br>
-    <a href="/hackathons" class="view-projects">➡️ View Hackathons</a>
-  </p>
-</section>
-<!-- 
-<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
-<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light" data-type="HORIZONTAL" data-vanity="amol-pagare-734967202" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/amol-pagare-734967202?trk=profile-badge">Amol Pagare</a></div>
-               -->
+</div>

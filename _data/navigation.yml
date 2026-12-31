@@ -6,7 +6,7 @@
 
 main:
   - title: "Home"
-    url: /about_tab/ 
+    url: /about/ 
 
   - title: "Projects"
     url: /projects/
