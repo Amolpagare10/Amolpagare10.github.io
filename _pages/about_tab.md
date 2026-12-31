@@ -15,15 +15,14 @@ ul.tech-text li span.view-projects { display: block !important; width: fit-conte
 ul.tech-text li br { display: none; }
 ul.tech-text li { margin: 0 0 10px !important; }
 
-/* Intro box: same look as .view-projects */
+/* Intro: plain text, no box (overrides about_tab.css) */
 .tech-wrapper .tech-hero {
-  padding: 28px 32px;
-  border-radius: 12px;
-  background: rgba(0, 120, 255, 0.35);
-  border: 1px solid #4da6ff66;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  box-shadow: inset 0 0 14px #009dff55, 0 0 12px #007bff55;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 .tech-wrapper .tech-hero h1, .tech-wrapper .tech-hero p { color: #222; text-shadow: none; }
 .tech-wrapper .tech-hero h1 { margin-top: 0; }
