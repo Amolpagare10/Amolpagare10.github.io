@@ -18,16 +18,17 @@ body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*=
 
 <div class="tech-wrapper">
 
-<div class="tech-hero">
+<div class="view-projects">
+<!-- <div class="tech-hero"> -->
   <!-- <h1 class="tech-title">Hi, I'm <strong>Amol Pagare</strong> 👋🏻</h1> -->
 
-  <p class="tech-subtitle">
+  <!-- <p class="tech-subtitle"> -->
     I’m a final-year Dual Degree student (B.Tech + M.Tech) in Electrical Engineering at <strong>IIT Bombay</strong>. I’m passionate about <strong>computer architecture, VLSI design</strong>, and building systems where hardware meets software.
-  </p>
+  <!-- </p> -->
 
-  <p class="tech-subtitle">
+  <!-- <p class="tech-subtitle"> -->
     Next, I’ll be joining <strong>Qualcomm</strong> as a Hardware Engineer.
-  </p>
+  <!-- </p> -->
 </div>
 
 <h2 class="tech-heading">🧠 What I Work On</h2>
