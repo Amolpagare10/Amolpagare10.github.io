@@ -11,9 +11,9 @@ custom_css: about_tab.css
 body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*="fa"]) {
   font-family: Optima, Candara, "Segoe UI", sans-serif !important;
 }
-ul.tech-text li span.view-projects { display: block !important; width: fit-content; margin: 0 0 6px !important; }
+ul.tech-text li span.view-projects { display: block !important; width: fit-content; margin: 0 0 10px !important; }
 ul.tech-text li br { display: none; }
-ul.tech-text li { margin: 0 0 20px !important; }
+ul.tech-text li { margin: 0 0 10px !important; }
 </style>
 
 <div class="tech-bg"></div>
@@ -25,17 +25,17 @@ ul.tech-text li { margin: 0 0 20px !important; }
 <!-- <div class="tech-hero"> -->
   <!-- <h1 class="tech-title">Hi, I'm <strong>Amol Pagare</strong> 👋🏻</h1> -->
 
-  <!-- <p class="tech-subtitle"> -->
+  <p class="tech-heading">
     I’m currently a final-year Dual Degree student (B.Tech + M.Tech, 2022–2027) in Electrical Engineering at <strong>IIT Bombay</strong>, where I’m designing a RISC-V SoC for tapeout in TSMC 65nm. After graduating, I’ll be joining <strong>Qualcomm</strong> as a Hardware Engineer.
-  <!-- </p> -->
+  </p>
  
-  <!-- <p class="tech-subtitle"> -->
+  <p class="tech-heading">
     I have a background in computer architecture, VLSI design, and embedded systems, with work spanning FPGA-based ADAS acceleration, out-of-order superscalar processors, GPU architecture, and quantum computing, including an award in the IBM Quantum Challenge. My Dual Degree Project is with <strong>Prof. Laxmeesha Somappa</strong>, and I’ve been a Teaching Assistant for EE 709 (Testing and Verification of VLSI Circuits).
-  <!-- </p> -->
+  </p>
  
-  <!-- <p class="tech-subtitle"> -->
+  <p class="tech-heading">
     Away from chips, I like building things with my hands, from RC planes to XLR8, a robot made to get through complex paths in minimum time. I also enjoy following finance, quantitative analysis, and financial markets.
-  <!-- </p> -->
+  </p>
 <!-- </div> -->
 
 <h2 class="tech-heading">🧠 What I Work On</h2>
