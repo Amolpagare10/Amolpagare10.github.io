@@ -16,7 +16,7 @@ custom_css: about_tab.css
   <h1 class="tech-title">Hi! I'm <strong>Amol</strong> 👋🏻</h1>
 
   <p class="tech-subtitle">
-    1 I’m a Fourth-Year Dual Degree student in the Electrical Engineering Department at <strong>IIT Bombay</strong>, specializing in <strong>Electronic Systems</strong>. I work at the intersection of <strong>computer architecture, VLSI design, embedded systems, and intelligent algorithms</strong>.
+    yeyeyeyey I’m a Fourth-Year Dual Degree student in the Electrical Engineering Department at <strong>IIT Bombay</strong>, specializing in <strong>Electronic Systems</strong>. I work at the intersection of <strong>computer architecture, VLSI design, embedded systems, and intelligent algorithms</strong>.
   </p>
 
   <p class="tech-subtitle">
