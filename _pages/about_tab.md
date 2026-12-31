@@ -11,6 +11,8 @@ custom_css: about_tab.css
 body, body h1, body h2, body h3, body p, body li, body a, body span:not([class*="fa"]) {
   font-family: Optima, Candara, "Segoe UI", sans-serif !important;
 }
+ul.tech-text li span.view-projects { display: block !important; width: fit-content; margin: 0 0 14px !important; }
+ul.tech-text li { margin: 0 0 14px !important; }
 </style>
 
 <div class="tech-bg"></div>
