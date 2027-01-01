@@ -104,11 +104,7 @@ I was part of a super energetic 12-member core team that helped plan and execute
 
 ---
 
-# Miscellaneous
-
-A collection of robotics work, and hands-on technical projects that shaped my journey outside traditional coursework.
-
-## Robotics & Hands-On Engineering
+# Robotics & Hands-On Engineering
 
 ### RC Plane Build Project — IIT Bombay Aeromodelling Club
 Designed and assembled an **RC aircraft platform**, experimenting with aerodynamics, thrust–weight optimization, and stability control.  
