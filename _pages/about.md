@@ -4,7 +4,7 @@ permalink: /
 title: ""
 author_profile: true
 classes: wide
-custom_css: about_tab.css
+custom_css: about.css
 ---
 
 <style>
