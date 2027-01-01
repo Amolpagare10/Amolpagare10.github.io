@@ -14,11 +14,11 @@ main:
   # - title: "Resume"
   #   url: /files/Amol_Pagare_Resume.pdf
 
-  - title: "Hackathons"
+  - title: "Miscellaneous"
     url: /hackathons/
 
-  - title: "Miscellaneous"
-    url: /miscellaneous/
+  # - title: "Miscellaneous"
+  #   url: /miscellaneous/
 
   # - title: "Publications"
   #   url: /publications/
