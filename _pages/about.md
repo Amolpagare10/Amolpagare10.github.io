@@ -1,6 +1,6 @@
 ---
 layout: single
-permalink: /
+permalink: /about/
 title: ""
 author_profile: true
 classes: wide
